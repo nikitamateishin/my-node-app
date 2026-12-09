@@ -20,5 +20,8 @@
   ],
   "author": "Матеишин Никита, группа 478",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^14.0.3"
+  }
 }
