@@ -8,7 +8,14 @@ const { registerGenerateCommand } = require('../commands/generate');
 const { registerConvertCommand } = require('../commands/convert');
 const { registerInitCommand } = require('../commands/init');
 const { registerProcessCommand } = require('../commands/process');
+const { registerBuildCommand } = require('../commands/build');
+const { registerTestCommand } = require('../commands/test');
+const { registerDeployCommand } = require('../commands/deploy');
 const { setVerbose } = require('../utils/log');
+const { handleError, setupProcessHandlers } = require('../utils/errors');
+
+// Обработка неотловленных ошибок и promis-отказов.
+setupProcessHandlers();
 
 // Тонкий слой commander: только регистрация команд и опций.
 const program = new Command();
@@ -28,8 +35,8 @@ registerGenerateCommand(program);
 registerConvertCommand(program);
 registerInitCommand(program);
 registerProcessCommand(program);
+registerBuildCommand(program);
+registerTestCommand(program);
+registerDeployCommand(program);
 
-program.parseAsync(process.argv).catch((error) => {
-  console.error(error.message);
-  process.exitCode = 1;
-});
+program.parseAsync(process.argv).catch(handleError);

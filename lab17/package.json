@@ -9,7 +9,10 @@
   "scripts": {
     "start": "node bin/my-cli.js",
     "basic": "node basic-cli.js",
-    "test": "mocha \"tests/**/*.test.js\""
+    "test": "mocha \"tests/**/*.test.js\"",
+    "test:unit": "mocha \"tests/unit/*.test.js\"",
+    "test:integration": "mocha \"tests/integration/*.test.js\"",
+    "build:binary": "node scripts/package.js"
   },
   "keywords": [
     "cli",
@@ -27,5 +30,10 @@
     "commander": "^14.0.3",
     "inquirer": "^9.3.7",
     "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "mocha": "^11.8.0",
+    "postject": "^1.0.0-alpha.6"
   }
 }
