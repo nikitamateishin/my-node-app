@@ -35,8 +35,9 @@ async function collectProjectOptions(cliOptions) {
   const interactive = cliOptions.interactive !== false && Boolean(process.stdin.isTTY);
 
   if (interactive) {
-    const inquirer = require('inquirer');
-    const answers = await inquirer.prompt([
+    const { createPromptModule } = require('inquirer');
+    const prompt = createPromptModule();
+    const answers = await prompt([
       {
         type: 'input',
         name: 'name',

@@ -1,6 +1,6 @@
 'use strict';
 
-const inquirer = require('inquirer');
+const { createPromptModule } = require('inquirer');
 const { CliError } = require('../utils/errors');
 const { withSpinner } = require('../utils/spinner');
 const { success, warning, log } = require('../utils/output');
@@ -10,7 +10,7 @@ async function deployProject(options = {}) {
 
   if (env === 'production' && !options.force) {
     if (process.stdin.isTTY) {
-      const answer = await inquirer.prompt([
+      const answer = await createPromptModule()([
         {
           type: 'confirm',
           name: 'confirm',
