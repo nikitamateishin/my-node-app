@@ -6,6 +6,7 @@ const { version } = require('../package.json');
 const { registerBasicCommands } = require('../commands/basic');
 const { registerGenerateCommand } = require('../commands/generate');
 const { registerConvertCommand } = require('../commands/convert');
+const { registerInitCommand } = require('../commands/init');
 const { setVerbose } = require('../utils/log');
 
 // Тонкий слой commander: только регистрация команд и опций.
@@ -24,6 +25,7 @@ program.hook('preAction', (command) => {
 registerBasicCommands(program);
 registerGenerateCommand(program);
 registerConvertCommand(program);
+registerInitCommand(program);
 
 program.parseAsync(process.argv).catch((error) => {
   console.error(error.message);
