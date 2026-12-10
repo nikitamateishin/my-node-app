@@ -1,0 +1,21 @@
+{
+  "name": "lab18-os",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №18: исследование методов работы модуля OS",
+  "main": "os-info.js",
+  "scripts": {
+    "info": "node os-info.js",
+    "resources": "node os-resources.js",
+    "network": "node os-network.js",
+    "monitor": "node os-monitor.js",
+    "monitor:once": "node os-monitor.js --once"
+  },
+  "keywords": [
+    "node",
+    "os",
+    "lab"
+  ],
+  "author": "ББМО-01-23",
+  "license": "ISC",
+  "type": "commonjs"
+}
