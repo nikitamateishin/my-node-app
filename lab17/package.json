@@ -1,0 +1,39 @@
+{
+  "name": "my-cli",
+  "version": "1.0.0",
+  "description": "CLI-приложение для лабораторной работы №17 (Матеишин Никита, группа 478)",
+  "main": "bin/my-cli.js",
+  "bin": {
+    "my-cli": "bin/my-cli.js"
+  },
+  "scripts": {
+    "start": "node bin/my-cli.js",
+    "basic": "node basic-cli.js",
+    "test": "mocha \"tests/**/*.test.js\"",
+    "test:unit": "mocha \"tests/unit/*.test.js\"",
+    "test:integration": "mocha \"tests/integration/*.test.js\"",
+    "build:binary": "node scripts/package.js"
+  },
+  "keywords": [
+    "cli",
+    "commander",
+    "inquirer",
+    "chalk",
+    "ora"
+  ],
+  "author": "Матеишин Никита, группа 478",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-progress": "^3.12.0",
+    "commander": "^14.0.3",
+    "inquirer": "^9.3.7",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "mocha": "^11.8.0",
+    "postject": "^1.0.0-alpha.6"
+  }
+}
