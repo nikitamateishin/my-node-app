@@ -1,0 +1,22 @@
+{
+  "name": "lab19-events",
+  "version": "1.0.0",
+  "description": "Исследование методов работы модуля Events (лабораторная работа №19, группа 478)",
+  "main": "events-basic.js",
+  "scripts": {
+    "basic": "node events-basic.js",
+    "once": "node events-once.js",
+    "class": "node events-class.js",
+    "advanced": "node events-advanced.js",
+    "bus": "node event-bus.js",
+    "bus:server": "node event-bus.js --server"
+  },
+  "keywords": [
+    "node",
+    "events",
+    "lab"
+  ],
+  "author": "Матеишин Никита Анатольевич, группа 478",
+  "license": "ISC",
+  "type": "commonjs"
+}
