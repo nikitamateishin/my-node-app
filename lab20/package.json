@@ -1,0 +1,13 @@
+{
+  "name": "lab20-http-request",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа №20 — управление маршрутами на основе HTTP Request",
+  "scripts": {
+    "task1": "node task1-http-server.js",
+    "task2": "node task2-headers.js",
+    "task3": "node task3-body.js",
+    "task4": "node task4-router.js",
+    "task5": "node task5-advanced.js"
+  }
+}
