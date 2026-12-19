@@ -1,0 +1,37 @@
+{
+  "name": "lab24-rest-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа №24: REST API пользователей на Koa.js и MongoDB (группа 478)",
+  "main": "task5/src/server.js",
+  "scripts": {
+    "task1": "node task1/app.js",
+    "task2": "node task2/app.js",
+    "task3": "node task3/app.js",
+    "task4": "node task4/app.js",
+    "start": "node task5/src/server.js",
+    "test": "jest --runInBand",
+    "test:coverage": "jest --runInBand --coverage"
+  },
+  "dependencies": {
+    "@koa/router": "^12.0.1",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "koa": "^2.15.4",
+    "koa-bodyparser": "^4.4.1",
+    "mongodb": "^6.12.0",
+    "mongodb-memory-server": "^10.1.4",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.7",
+    "pino": "^9.5.0",
+    "supertest": "^7.0.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
